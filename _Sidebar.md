@@ -2,3 +2,4 @@
 ## [Analiza i specifikacija zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva)
 1. [Uvod](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#1-uvod)
    - [Svrha](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#11-svrha)
+   - [Opseg](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#12-opseg)
