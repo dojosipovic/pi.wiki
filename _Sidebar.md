@@ -5,3 +5,4 @@
    - [Opseg](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#12-opseg)
    - [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#12-opseg)
    - [Reference](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#14-reference)
+   - [Struktura dokumenta](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/Analiza-i-specifikacija-zahtjeva#15-struktura-dokumenta)
