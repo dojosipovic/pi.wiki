@@ -5,3 +5,7 @@
 ### 1.3. Definicije, akronimi i skraćenice
 ### 1.4. Reference
 ### 1.5. Struktura dokumenta
+## 2. Općeniti opis
+### 2.1. Perspektiva proizvoda
+### 2.1. Perspektiva proizvoda
+### 2.1. Perspektiva proizvoda
