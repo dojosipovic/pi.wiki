@@ -44,7 +44,16 @@ Help Desk služi za evidenciju zahtjeva te njihovo praćenje i dokumentiranje u 
 ### 1.5. Struktura dokumenta
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
+Softversko rješenje zamišljeno je da zamijeni trenutni način slanja zahtjeva e-mailom te ne predstavlja dio nekog većeg sustava. Help Desk bi se trebao povezati sa bazom podataka u koju će se spremati podaci o svim zahtjevima koji će se kreirati i rješavati u softverskom rješenju dok će korisnici Help Deska koristiti klijentsku aplikaciju koja će se nalaziti na računalu krajnjeg korisnika. Baza podataka sustava bila bi centralizirana radi lakšeg pristupa i dijeljenja podataka između korisnika cijelog sustava. Korisnici sustava trebali bi moći pristupiti podacima preko aplikacije na računalu s bilo koje lokacije ukoliko im je dopušten pristup internetskoj mreži i ukoliko se mogu prijaviti u aplikaciju. Softversko rješenje biti će povezano s komunikacijskom tehnologijom e-mail preko koje će korisnici sustava dobivati obavijesti o preuzimanju njihovih zahtjeva.
+Help Desk nema potrebu izravnog korištenja hardverskih komponenti. Predviđeno je da uporaba resursa za klijentsku aplikaciju Help Deska bude osigurana preko uporabe operacijskog sustava.
+
 ### 2.2. Funkcije proizvoda
+Budući korisnici softverskog rješenja Help Deska očekuju od softvera sljedeće mogućnosti:
+ - Kreiranje i slanje zahtjeva
+ - Praćenje svojih zahtjeva
+ - Primanje povratnih informacija djelatnika CIP-a
+ - Uvid u svoje poslane zahtjeve
+
 ### 2.3. Karakteristike korisnika
 ### 2.4. Ograničenja
 ### 2.5. Pretpostavke i ovisnost
