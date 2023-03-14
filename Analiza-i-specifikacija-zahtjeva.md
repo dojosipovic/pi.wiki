@@ -5,7 +5,7 @@
 Ovaj dokument napravljen je kako bi se predstavile specifikacije softverskih zahtjeva za Help Desk, softver koji je namijenjen za slanje i primanje zahtjeva korisnika sustava te rješavanje samih zahtjeva. Softver je namijenjem za lakše praćenje kvarova ili sličnih zahtjeva *Centru za informatičku podršku* (CIP) na fakultetu. Specifikacije zahtjeva kreirane su prema opisu projektnog zadatka nastavnika na kolegiju *Programsko inženjerstvo* (PI) na Fakultetu organizacije i informatike u Varaždinu. Skupina ljudi kojima je ovaj dokument namijenjen su nastavnici kolegija koji će upravo pomoću ovog dokumenta moći pratiti napredak razvijanja dokumentacije projektnog zadatka i moći će pristupiti programskom kodu softverskog rješenja koji će biti napravljen prema kriterijima prema kojima se ovaj projektni zadatak mora napraviti.
 
 ### 1.2. Opseg
-Cilj softvera Help Desk-a za Centar za informatičku podršku je pružanje učinkovite i djelotvorne podrške korisnicima uz održavanje jasne komunikacije i dokumentiranja procesa podrške. Softver se upotrebljava kako bi se evidentirali zahtjevi
+Cilj softvera Help Desk-a za Centar za informatičku podršku je pružanje učinkovite i djelotvorne podrške korisnicima uz održavanje jasne komunikacije i dokumentiranja procesa podrške. Softver se upotrebljava kako bi se evidentirali zahtjevi osoblja koji rade na fakultetu. Budući da je osoblje zahtjeve slalo putem e-maila CIP-u, Help Deskom će se ti zahtjevi nalaziti na jednom mailu te se neće morati pregledavati sandučić e-maila.
 
 Broj zahtjeva | Zahtjev podnio | Vrijeme kreiranja zahtjeva | Opis zahtjeva | Zahtjev preuzeo | Komentari | Prioritet | Status
 -|-|-|-|-|-|-|-
