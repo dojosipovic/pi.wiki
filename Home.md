@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva za Help Desk
+# Analiza i specifikacija zahtjeva za Help Desk
 
 ## 1. Uvod
 ### 1.1. Svrha
