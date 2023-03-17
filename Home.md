@@ -89,7 +89,7 @@ Identifikator|FZ-1
 
 Identifikator|FZ-2
 :--------    |:--------
-**Zahtjev** | Sustav će omogućiti kreiranje zahtjeva korisnicima uz uvjet da ne pripadaju grupi djelatnika CIP-a
+**Zahtjev** | Sustav će omogućiti kreiranje zahtjeva samo onim korisnicima koji pripadaju osoblju fakulteta
 **Obrazloženje**
 **Način provjere**
 **Prioritet [1-5]**
@@ -106,6 +106,14 @@ Identifikator|FZ-3
 Identifikator|FZ-4
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti preuzimanje zahtjeva samo djelatnicima CIP-a
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-5
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti dodjeljivanje prioriteta zahtjeva onom korisniku koji je zahtjev preuzeo
 **Obrazloženje**
 **Način provjere**
 **Prioritet [1-5]**
