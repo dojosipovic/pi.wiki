@@ -69,3 +69,12 @@ Prema zahtjevima korisnika za Help Desk nisu predviđene takve izmjene zahtjeva 
 
 ### 2.6. Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
+
+## 3. Specifični korisnički zahtjevi
+Identifikator|FZ-1
+:--------    |:--------
+**Zahtjev**
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1 -5]**
+**Izvor**
