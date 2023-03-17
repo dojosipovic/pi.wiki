@@ -71,10 +71,42 @@ Prema zahtjevima korisnika za Help Desk nisu predviđene takve izmjene zahtjeva 
 Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Specifični korisnički zahtjevi
-Identifikator|FZ-1
+Identifikator|FZ-1|
 :--------    |:--------
 **Zahtjev**
 **Obrazloženje**
 **Način provjere**
-**Prioritet [1 -5]**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-1
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-2
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti kreiranje zahtjeva korisnicima uz uvjet da ne pripadaju grupi djelatnika CIP-a
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-3
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti kreiranje zahtjeva uz uvjet da je ispunjen opis zahtjeva
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-4
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti preuzimanje zahtjeva samo djelatnicima CIP-a
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
 **Izvor**
