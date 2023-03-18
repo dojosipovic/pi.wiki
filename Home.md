@@ -71,7 +71,7 @@ Prema zahtjevima korisnika za Help Desk nisu predviđene takve izmjene zahtjeva 
 Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Specifični korisnički zahtjevi
-### 3.1 Svi korisnici
+### Svi korisnici
 Identifikator|FZ-1
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima
@@ -88,7 +88,7 @@ Identifikator|FZ-2
 **Prioritet [1-5]** | 2
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
-### 3.2 Osoblje fakulteta
+### Osoblje fakulteta
 Identifikator|FZ-3
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva uz uvjet da je ispunjen opis zahtjeva
@@ -105,7 +105,7 @@ Identifikator|FZ-4
 **Prioritet [1-5]** | 1
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
-### 3.3 Djelatnici CIP-a
+### Djelatnici CIP-a
 Identifikator|FZ-5
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pregledavanje novih zahtjeva djelatnicima CIP-a 
@@ -169,3 +169,5 @@ Identifikator|FZ-12
 **Način provjere** | Statistički podaci imaju neizravnu povezanost s izvještajima koji mogu biti kreirani. Usporedbom podataka na izvještajima i na statistici, može se provjerili validnost podataka.
 **Prioritet [1-5]** | 5
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+### 3.1 Dinamika realizacije zahtjeva
