@@ -71,49 +71,100 @@ Prema zahtjevima korisnika za Help Desk nisu predviđene takve izmjene zahtjeva 
 Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Specifični korisnički zahtjevi
-Identifikator|FZ-1|
-:--------    |:--------
-**Zahtjev**
-**Obrazloženje**
-**Način provjere**
-**Prioritet [1-5]**
-**Izvor**
-
+### 3.1 Svi korisnici
 Identifikator|FZ-1
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima
-**Obrazloženje**
-**Način provjere**
-**Prioritet [1-5]**
-**Izvor**
+**Obrazloženje** | U Help Desk moći će se prijavljivati samo osoblje fakulteta i djelatnici CIP-a kako bi pristup bio omogućen samo osobama koje su vezane uz fakultet. Registracija korisnika nije predviđena, nego će računi osoblja fakulteta i djelatnika CIP-a biti uvezeni u bazu.
+**Način provjere** | U pokušaju prijave u sustav, daljnji rad u Help Desku će biti omogućen unošenjem ispravnih korisničkih podataka i uspješnom autentifikacijom. U slučaju unosa neispravnih korisničkih podataka, autentifikacija je neuspješna i pristup sustavu biti će onemogućen.
+**Prioritet [1-5]** | 1
+**Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
 Identifikator|FZ-2
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva samo onim korisnicima koji pripadaju osoblju fakulteta
-**Obrazloženje**
-**Način provjere**
-**Prioritet [1-5]**
-**Izvor**
+**Obrazloženje** | Ukoliko korisnički račun pripada grupi *korisnici* u koje spada osoblje fakulteta, biti će moguće kreiranje zahtjeva. Korisnički račun koji pripada grupi *djelatnici* u koje spadaju djelatnici CIP-a, neće moći kreirati korisničke zahtjeve.
+**Način provjere** | Nakon uspješne prijave u sustav, osoblje fakulteta imati će opciju kreiranja novog zahtjeva u Help Desku. Djelatnici CIP-a neće moći kreirati zahtjeve iz razloga što je njihova uloga rješavanje zahtjeva u sustavu od strane osoblja fakulteta.
+**Prioritet [1-5]** | 2
+**Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
+### 3.2 Osoblje fakulteta
 Identifikator|FZ-3
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva uz uvjet da je ispunjen opis zahtjeva
-**Obrazloženje**
-**Način provjere**
-**Prioritet [1-5]**
-**Izvor**
+**Obrazloženje** | Korisnici koji spadaju u grupu djelatnika fakulteta, prilikom kreiranja zahtjeva ispunjavaju polje opisa zahtjeva koje je nužno ispuniti kako bi djelatnik CIP-a prilikom pregledavanja zahtjeva dobio informaciju koji je razloh kreiranja zahtjeva te bolje shvatio zahtjev korisnika. Zahtjev koji nema opis ne daje nikakvu informaciju o tome što je djelatnik fakulteta htio te bi se takav zahtjev smatrao nevažećim.
+**Način provjere** | Prilikom izrade zahtjeva, korisnik ispunjava polje opisa zahtjeva. Ako je opis zahtjeva ostao prazan, korisniku se ne dozvoljava kreiranje takvog zahtjeva i obavještava se kako je izsotavio polje opisa prazno. Korisnik ima mogućnost odustati od izrade zahtjeva ili ispuniti polje opisa zahtjeva i kreirati svoj zahtjev.
+**Prioritet [1-5]** | 2
+**Izvor** | Autor projekta
 
 Identifikator|FZ-4
 :--------    |:--------
+**Zahtjev** | Sustav će omogućiti pregledavanje vlastitih zahtjeva ukoliko ih korisnik posjeduje
+**Obrazloženje** | Korisnik će imati mogućnost pregledavanja svojih zahtjeva. Korisniku će biti prikazani zahtjevi koje je napravio. Moći će vidjeti sve svoje zahtjeve, one koji su u toku rješavanja kao i one koji su završeni ili odbijeni.
+**Način provjere** | Nakon prijave u sustav, korisniku će biti prikazani svi zahtjevi koji je napravio i korisnik će ih moći pregledavati. Ukoliko korinsik nije napravio nikakve zahtjeve u Help Desku, neće moći ništa vidjeti jer će lista zahtjeva biti prazna. Kornsik ne bi smo vidjeti zahtjeve ostalih korisnika.
+**Prioritet [1-5]** | 1
+**Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+### 3.3 Djelatnici CIP-a
+Identifikator|FZ-5
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti pregledavanje novih zahtjeva djelatnicima CIP-a 
+**Obrazloženje** | Djelatnici CIP-a moći će vidjeti sve nove zahtjeve koji su pristigli u sustav od strane djelatnika fakulteta. Prikazani će biti zahtjevi koje nitko od djelatnika CIP-a nije preuzeo za rješavanje. Zahtjevi koji su vidljivi moći će se preuzeti za rješavanje te se nakon preuzimanja zahtjev više ne prikazuje ostalim djelatnicima CIP-a. 
+**Način provjere** | Novokreirani zahtjev kreiran od strane nekog člana korisnika osoblja fakulteta vidljiv je svim djelatnicima CIP-a u aplikaciji. Korisnik koji je kreirao zahtjev u tom trenutku vidi da njegov zahtjev nema djelatnika koji ga je preuzeo. Djelatnik može preuzeti takav korisnički zahjtev te se nakon preuzimanja zahtjeva uklanja s liste slobodnih zahtjeva i drugi djelatnici CIP-a ne vide više taj zahtjev na svojim listama. Korsniku koji je kreirao zahtjev, nakon preuzimanja njegovog zahtjeva, sada može vidjeti ime djelatnika koji je njegov zahtjev preuzeo.
+**Prioritet [1-5]** | 4
+**Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Identifikator|FZ-6
+:--------    |:--------
 **Zahtjev** | Sustav će omogućiti preuzimanje zahtjeva samo djelatnicima CIP-a
+**Obrazloženje** | Kreirani zahtjev koji nije preuzet vidljiv je djelatnicima CIP-a i korisniku koji je taj zahtjev kreirao. Samo djelatnici CIP-a preko sustava mogu preuzimati zahtjeve napravljene od strane osoblja fakulteta.
+**Način provjere** | Nakon što netko od korisnika osoblja fakulteta napravo novi zahtjev, neće sadržavati ime djelatnika CIP-a sve dok ga djelatnik ne preuzme. Preuzimanje zahtjeva omogućeno je samo djelatnicima CIP-a. Korisnicima koji spadaju u grupu osoblja fakulteta ne bi smjeli preuzeti svoj zahtjev niti bilo koji drugi zahtjev u sustavu. Nakon što djelatnik preuzme zahtjev, ostali djelatnici CIP-a ga ne mogu više vidjeti među novim zahtjevima u sustavu.
+**Prioritet [1-5]** | 2
+**Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Identifikator|FZ-7
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti pregledavanje vlastitih preuzetih zahtjeva djelatnika CIP-a ukoliko ih ima
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]** | 5
+**Izvor**
+
+Identifikator|FZ-8
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti dodjeljivanje prioriteta zahtjeva onom djelatniku koji je zahtjev preuzeo
 **Obrazloženje**
 **Način provjere**
 **Prioritet [1-5]**
 **Izvor**
 
-Identifikator|FZ-5
+Identifikator|FZ-9
 :--------    |:--------
-**Zahtjev** | Sustav će omogućiti dodjeljivanje prioriteta zahtjeva onom korisniku koji je zahtjev preuzeo
+**Zahtjev** | Sustav će omogućiti promjenu statusa zahtjeva onom djelatniku koji je zahtjev preuzeo
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-10
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti pisanje komentara na zahtjev onom djelatniku koji je zahtjev preuzeo
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-11
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti pregledavanje i izradu izvještaja sustava djelatnicima CIP-a
+**Obrazloženje**
+**Način provjere**
+**Prioritet [1-5]**
+**Izvor**
+
+Identifikator|FZ-12
+:--------    |:--------
+**Zahtjev** | Sustav će omogućiti prikaz statističkih podataka o zahtjevima djelatnicima CIP-a
 **Obrazloženje**
 **Način provjere**
 **Prioritet [1-5]**
