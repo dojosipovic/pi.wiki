@@ -13,3 +13,8 @@
    - [Ograničenja](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#24-ograni%C4%8Denja)
    - [Pretpostavke i ovisnost](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#25-pretpostavke-i-ovisnost)
    - [Ostalo](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#26-ostalo)
+3. [Specifični korisnički zahtjevi](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#3-specifi%C4%8Dni-korisni%C4%8Dki-zahtjevi)
+   - [Svi korisnici](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#svi-korisnici)
+   - [Osoblje fakulteta](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#osoblje-fakulteta)
+   - [Djelatnici CIP-a](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#djelatnici-cip-a)
+   - [Dinamika realizacije zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#31-dinamika-realizacije-zahtjeva)
