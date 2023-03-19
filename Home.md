@@ -80,6 +80,10 @@ Identifikator|FZ-1
 **Prioritet [1-5]** | 1
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
+Skica zaslona prijave:
+
+![Prijava](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prijava.png)
+
 Identifikator|FZ-2
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva samo onim korisnicima koji pripadaju osoblju fakulteta
@@ -87,6 +91,10 @@ Identifikator|FZ-2
 **Način provjere** | Nakon uspješne prijave u sustav, osoblje fakulteta imati će opciju kreiranja novog zahtjeva u Help Desku. Djelatnici CIP-a neće moći kreirati zahtjeve iz razloga što je njihova uloga rješavanje zahtjeva u sustavu od strane osoblja fakulteta. Prilikom kreiranja novog zahtjeva korinisnik vidi svoj zahtjev u listu zahtjeva.
 **Prioritet [1-5]** | 2
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Skica zaslona koju vidi osoblje fakulteta:
+
+![Zaslon osoblja fakulteta](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/korisnik.png)
 
 ### Osoblje fakulteta
 Identifikator|FZ-3
