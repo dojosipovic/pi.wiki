@@ -75,7 +75,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 Identifikator|FZ-1
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima
-**Obrazloženje** | U Help Desk moći će se prijavljivati samo osoblje fakulteta i djelatnici CIP-a kako bi pristup bio omogućen samo osobama koje su vezane uz fakultet. Registracija korisnika nije predviđena, nego će računi osoblja fakulteta i djelatnika CIP-a biti uvezeni u bazu.
+**Obrazloženje** | U Help Desk moći će se prijavljivati samo osoblje fakulteta i djelatnici CIP-a kako bi pristup bio omogućen samo osobama koje su vezane uz fakultet. Registracija korisnika nije predviđena, nego će računi osoblja fakulteta i djelatnika CIP-a biti uvezeni u bazu. Svaki korinsik moći će se prijaviti u sustav pokretanjem aplikacije te unosom korisničkih podataka u formu. Forma prijave zahtijevati će unos korisničkog imena u domeni organizacije fakulteta te pripadajuću zaporku korisnika koju je općenito koristio uz svoj domenski korisnički račun. Nakon unosa podataka korisnik mora pritisnuti gumb za prijavu kako bi ga sustav prijavio. Ukoliko je uneseno krivo korisničko ime ili lozinka, korisniku će se na ekranu ispisati obavijest o tome. Korisnik u tom slučaju ispravlja unešene podatke i ponovno se prijavljuje s ispravljenim korisničkik podacima za prijavu. Prilikom uspješne prijave korisnik će vidjeti promjenu sučelja.
 **Način provjere** | U pokušaju prijave u sustav, daljnji rad u Help Desku će biti omogućen unošenjem ispravnih korisničkih podataka i uspješnom autentifikacijom. U slučaju unosa neispravnih korisničkih podataka, autentifikacija je neuspješna i pristup sustavu biti će onemogućen.
 **Prioritet [1-5]** | 1
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
@@ -83,8 +83,8 @@ Identifikator|FZ-1
 Identifikator|FZ-2
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva samo onim korisnicima koji pripadaju osoblju fakulteta
-**Obrazloženje** | Ukoliko korisnički račun pripada grupi *korisnici* u koje spada osoblje fakulteta, biti će moguće kreiranje zahtjeva. Korisnički račun koji pripada grupi *djelatnici* u koje spadaju djelatnici CIP-a, neće moći kreirati korisničke zahtjeve.
-**Način provjere** | Nakon uspješne prijave u sustav, osoblje fakulteta imati će opciju kreiranja novog zahtjeva u Help Desku. Djelatnici CIP-a neće moći kreirati zahtjeve iz razloga što je njihova uloga rješavanje zahtjeva u sustavu od strane osoblja fakulteta.
+**Obrazloženje** | Ukoliko korisnički račun pripada grupi *korisnici* u koje spada osoblje fakulteta, biti će moguće kreiranje zahtjeva. Korisnički račun koji pripada grupi *djelatnici* u koje spadaju djelatnici CIP-a, neće moći kreirati korisničke zahtjeve. Djelatnici CIP-a neće imati mogućnost kreiranja zahtjeva budući da je njihova uloga rješavanje zahtjeva u sutavu. *Korisnici* će moći kreirati novi zahtjev pritiskom na odgovarajuću opciju u aplikaciji "Novi zahtjev" gdje će morati unesti podatke koje ih sustav traži kako bi se zahtjev uspješno napravio. Nakon unosa traženih podataka biti će moguće napraviti zahtjev te će ga se moći vidjeti u svojim zahtjevima u aplikaciji.
+**Način provjere** | Nakon uspješne prijave u sustav, osoblje fakulteta imati će opciju kreiranja novog zahtjeva u Help Desku. Djelatnici CIP-a neće moći kreirati zahtjeve iz razloga što je njihova uloga rješavanje zahtjeva u sustavu od strane osoblja fakulteta. Prilikom kreiranja novog zahtjeva korinisnik vidi svoj zahtjev u listu zahtjeva.
 **Prioritet [1-5]** | 2
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
