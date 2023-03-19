@@ -154,6 +154,10 @@ Identifikator|FZ-7
 **Prioritet [1-5]** | 5
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
+Skica zaslona djelatnika CIP-a na kojem se vide preuzeti zahtjevi:
+
+![Skica zaslona djelatnika CIP-a na kojem se vide preuzeti zahtjevi](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici.png)
+
 Identifikator|FZ-8
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti dodjeljivanje prioriteta zahtjeva djelatniku koji je zahtjev preuzeo
@@ -161,6 +165,10 @@ Identifikator|FZ-8
 **Način provjere** | Prilikom preuzimanja zahtjeva djelatnik postavlja prioritet zahtjevu. Zahtjev koji je preuzet može se vidjeti u listi preuzetih zahtjeva u kojoj može izmjenjivat podatke o pojedinom zahtjevu. Prilikom mijenjanja podataka zahtjeva korisnik treba vidjeti ažurirane podatke u zahtjevu kojeg je kreirao.
 **Prioritet [1-5]** | 3
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Skica dodjeljivanja prioriteta zahtjevu:
+
+![Skica dodjeljivanja prioriteta zahtjevu](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_zahtjev_preuzet_detalji.png)
 
 Identifikator|FZ-9
 :--------    |:--------
@@ -170,6 +178,10 @@ Identifikator|FZ-9
 **Prioritet [1-5]** | 3
 **Izvor**
 
+Skica promjena statusa zahtjeva:
+
+![Skica promjena statusa zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_zahtjev_preuzet_detalji2.png)
+
 Identifikator|FZ-10
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pisanje komentara na zahtjev djelatniku koji je zahtjev preuzeo
@@ -177,6 +189,10 @@ Identifikator|FZ-10
 **Način provjere** | Prilikom izmjene ili dodavanja komentara na zahtjev, djelatnik ponovnim odabirom zahtjeva vidi napisan komentar. Korisnik koji je kreirao zahtjev, na zahtjevu vidi dodani komentar od djelatnika CIP-a. 
 **Prioritet [1-5]** | 5
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Skica upisa komentara na zahtjev:
+
+![Skica upisa komentara na zahtjev](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_zahtjev_preuzet_detalji3.png)
 
 Identifikator|FZ-11
 :--------    |:--------
@@ -186,6 +202,10 @@ Identifikator|FZ-11
 **Prioritet [1-5]** | 5
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
+Skica izvještaja zahtjeva:
+
+![Skica izvještaja zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_izvjestaj.png)
+
 Identifikator|FZ-12
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti prikaz statističkih podataka o zahtjevima djelatnicima CIP-a
@@ -193,5 +213,9 @@ Identifikator|FZ-12
 **Način provjere** | Statistički podaci imaju neizravnu povezanost s izvještajima koji mogu biti kreirani. Usporedbom podataka na izvještajima i na statistici, može se provjerili validnost podataka.
 **Prioritet [1-5]** | 5
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Skica statistike zahtjeva:
+
+![Skica statistike zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_statistika.png)
 
 ### 3.1 Dinamika realizacije zahtjeva
