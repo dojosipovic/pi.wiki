@@ -92,7 +92,7 @@ Identifikator|FZ-2
 **Prioritet [1-5]** | 2
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
-Skica zaslona koju vidi osoblje fakulteta:
+Skica zaslona kojeg vidi osoblje fakulteta:
 
 ![Zaslon osoblja fakulteta](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/korisnik.png)
 
@@ -130,6 +130,10 @@ Identifikator|FZ-5
 **Prioritet [1-5]** | 4
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
+Skica zaslona kojeg vide djelatnici CIP-a:
+
+![Skica zaslona kojeg vide djelatnici CIP-a](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici.png)
+
 Identifikator|FZ-6
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti preuzimanje zahtjeva samo djelatnicima CIP-a
@@ -137,6 +141,10 @@ Identifikator|FZ-6
 **Način provjere** | Nakon što netko od korisnika osoblja fakulteta napravo novi zahtjev, neće sadržavati ime djelatnika CIP-a sve dok ga djelatnik ne preuzme. Preuzimanje zahtjeva omogućeno je samo djelatnicima CIP-a. Korisnicima koji spadaju u grupu osoblja fakulteta ne bi smjeli preuzeti svoj zahtjev niti bilo koji drugi zahtjev u sustavu. Nakon što djelatnik preuzme zahtjev, ostali djelatnici CIP-a ga ne mogu više vidjeti među novim zahtjevima u sustavu. Korisnik koji je kreirao zahtjev nakon preuzimanja zahtjeva od strane djelatnika CIP-a trebao bi u svojim zahtjevima vidjeti ime djelatnika koji je zahtjev preuzeo.
 **Prioritet [1-5]** | 2
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
+
+Skica zaslona detalja novog zahtjeva:
+
+![Skica zaslona detalja novog zahtjeva:](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_zahtjev_detalji.png)
 
 Identifikator|FZ-7
 :--------    |:--------
