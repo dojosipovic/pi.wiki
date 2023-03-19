@@ -102,7 +102,7 @@ Identifikator|FZ-3
 **Zahtjev** | Sustav će omogućiti kreiranje zahtjeva uz uvjet da je ispunjen opis zahtjeva
 **Obrazloženje** | Korisnici koji spadaju u grupu djelatnika fakulteta, prilikom kreiranja zahtjeva ispunjavaju polje opisa zahtjeva koje je nužno ispuniti kako bi djelatnik CIP-a prilikom pregledavanja zahtjeva dobio informaciju koji je razlog kreiranja zahtjeva te bolje shvatio zahtjev korisnika. Zahtjev koji nema opis ne daje nikakvu informaciju o tome što je djelatnik fakulteta htio te bi se takav zahtjev smatrao nevažećim. Prilikom kreiranja zahtjeva korisniku će se otvoriti prozor u kojem mora ispuniti polje opisa zahtjeva u koje mora opisati zahtjev kojeg želi kreirati. U opisu zahtjeva korisnik mora navesti objašnjenje zahtjeva i lokaciju kako bi djelatnik CIP-a mogao ispravno reagirati na zahtjev. Ukoliko korisnik ne napiše zadovoljavajuće informacije o zahtjevu, djelatnik neće moći razumjeti što korisnik želi kreiranjem zahtjeva. Prilikom kreiranja zahtjeva korisnik neće moći kreirati zahtjev ako je polje opisa neispunjeno, odnosno ostavljeno prazno. Prilikom pokušaja kreiranja zahtjeva bez ispunjenja polja opisa, sustav će korisniku generirati poruku kako je izostavio polj opisa te mu se neće dozvoliti kreiranje takvog zahtjeva. Ukoliko korisnik napiše nerazumljiv ili neshvatljiv opis, djelatnik CIP-a može odbiti zahtjev korisnika. U tom slučaju ako korisnik smatra da se prema njegovom zahtjevu nije ispravno pristupilo, kreira novi zahtjev u kojem detaljnije objašnjava problem.
 **Način provjere** | Prilikom izrade zahtjeva, korisnik ispunjava polje opisa zahtjeva. Ako je opis zahtjeva ostao prazan, korisniku se ne dozvoljava kreiranje takvog zahtjeva i obavještava se kako je izostavio polje opisa prazno. Korisnik ima mogućnost odustati od izrade zahtjeva ili ispuniti polje opisa zahtjeva i kreirati svoj zahtjev.
-**Prioritet [1-5]** | 5
+**Prioritet [1-5]** | 2
 **Izvor** | Autor projekta
 
 Skica zaslona kreiranja zahtjeva:
@@ -127,7 +127,7 @@ Identifikator|FZ-5
 **Zahtjev** | Sustav će omogućiti pregledavanje novih zahtjeva djelatnicima CIP-a 
 **Obrazloženje** | Djelatnici CIP-a moći će vidjeti sve nove zahtjeve koji su pristigli u sustav od strane djelatnika fakulteta. Prikazani će biti zahtjevi koje nitko od djelatnika CIP-a nije preuzeo za rješavanje. Zahtjevi koji su vidljivi moći će se preuzeti za rješavanje te se nakon preuzimanja zahtjev više ne prikazuje ostalim djelatnicima CIP-a. U sučelju aplikacije djelatnik CIP-a imati će polje novih zahtjeva u sustavu gdje će biti prikazani zahtjevi korisnika koje nije od djelatnika CIP-a nije preuzeo. Svakim kreiranjem novog zahtjeva korisnika, djelatnicima će se novi zahtjev prikazati u popisu novih zahtjeva.
 **Način provjere** | Novokreirani zahtjev kreiran od strane člana korisnika osoblja fakulteta vidljiv je svim djelatnicima CIP-a u aplikaciji. Korisnik prilikom kreiranja zahtjeva vidi da zahtjev nema djelatnika koji je zahtjev preuzeo. Djelatnik može preuzeti korisnički zahtjev te se nakon preuzimanja zahtjeva uklanja s liste slobodnih zahtjeva i drugi djelatnici CIP-a ne vide više taj zahtjev na svojim listama.
-**Prioritet [1-5]** | 4
+**Prioritet [1-5]** | 1
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
 Skica zaslona kojeg vide djelatnici CIP-a:
@@ -151,7 +151,7 @@ Identifikator|FZ-7
 **Zahtjev** | Sustav će omogućiti pregledavanje preuzetih zahtjeva djelatnika CIP-a ukoliko ih ima
 **Obrazloženje** | Djelatnih CIP-a će moći pregledavati zahtjeve korisnika koje je preuzeo. Preuzeti zahtjevi nalaziti će se u polju preuzetih zahtjeva. Svaki djelatnik može vidjeti zahtjeve koje je preuzeo. Svaki zahtjev djelatnik CIP-a će moći odabrati pojedini zahtjev u polju. Odabrani zahtjev moći će uređivati klikom na gumb "Detalji" otvara mu se prozor u kojem može vidjeti ime korisnika koji je zahtjev kreirao i opis zahtjeva. Djelatnik će imati polje u koje će moći unositi komentar na zahtjev. Moći će dodjeljivati status zahtjevu i mijenjati prioritet zahtjevu. Nakon napravljenih promjena na otvorenom prozoru promjene se spremaju klikom na gumb "Spremi". Postavljanje statusa zahtjeva u stanje "Zatvoren" ili "Odbijen" prilikom spremanja klikom na gumb "Spremi", zahtjev se više neće nalaziti u polju preuzetih zahtjeva. Ukoliko djelatnik nije preuzeo niti jedan zahtjev, lista prikazanih preuzetih zahtjeva biti će prazna.
 **Način provjere** | Djelatnik pregledava preuzete zahtjeve. Ukoliko djelatnik nije preuzeo niti jedan zahtjev ne bi smio vidjeti niti jedan zahtjev na listi. U listu novih zahtjeva može preuzeti zahtjev kojeg želi. Preuzeti zahtjev odabran s liste novih zahtjeva u sustavu trebao bi mu se sada prikazivati u listi preuzetih zahtjeva. Svaki novi zahtjev kojeg djelatnik CIP-a preuzme, trebao bi se dodati u listu preuzetih zahtjeva. U listi preuzetih zahtjeve ne bi se smjeli nalaziti zahtjevi preuzeti od strane drugih djelatnika CIP-a.
-**Prioritet [1-5]** | 5
+**Prioritet [1-5]** | 3
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
 Skica zaslona djelatnika CIP-a na kojem se vide preuzeti zahtjevi:
@@ -163,7 +163,7 @@ Identifikator|FZ-8
 **Zahtjev** | Sustav će omogućiti dodjeljivanje prioriteta zahtjeva djelatniku koji je zahtjev preuzeo
 **Obrazloženje** | Svaki djelatnik koji je preuzeo zahtjev može postavljati prioritet zahtjeva koji odabire po vlastitoj procjeni. Zahtjeve koje je djelatnik preuzeo može vidjeti u listi preuzetih zahtjeva. U listi preuzetih zahtjeva djelatnik CIP-a odabire zahtjev kojemu želi promijeniti prioritet. Klikom an gumb "Detalji" otvara mu se prozor u kojem su prikazani atributi zahtjeva. Djelatnik mijenja prioritet zahtjeva klikom na padajući izbornik prioriteta i izabire prioritet po procjeni. Nakon odabira prioriteta, potrebno je kliknuti gumb "Spremi" kako bi se unesene promjene primijenile i spremile u sustav.
 **Način provjere** | Prilikom preuzimanja zahtjeva djelatnik postavlja prioritet zahtjevu. Zahtjev koji je preuzet može se vidjeti u listi preuzetih zahtjeva u kojoj može izmjenjivat podatke o pojedinom zahtjevu. Prilikom mijenjanja podataka zahtjeva korisnik treba vidjeti ažurirane podatke u zahtjevu kojeg je kreirao.
-**Prioritet [1-5]** | 3
+**Prioritet [1-5]** | 4
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
 Skica dodjeljivanja prioriteta zahtjevu:
@@ -175,7 +175,7 @@ Identifikator|FZ-9
 **Zahtjev** | Sustav će omogućiti promjenu statusa zahtjeva onom djelatniku koji je zahtjev preuzeo
 **Obrazloženje** | Svakom preuzetom zahtjevu, djelatnik koji je zahtjev preuzeo, može ažurirati status zahtjeva po potrebi. Kako obrada korisničkog zahtjeva napreduje, djelatnik CIP-a mijenja statuse zahtjeva iz razloga da evidentira napredak zahtjev kako bi ga i korisnik mogao vidjeti. Djelatnik mijenja status zahtjeva zahtjevima koje je preuzeo, odnosno zahtjevima koji se nalaze na listu preuzetih zahtjeva. Zahtjev kojemu se želi promijeniti status odabire se iz polja preuzetih zahtjeva. Klikom na gumb "Detalji" otvara se prozor u kojemu djelatnik može promijeniti status zahtjevu klikom na izbornik u kojem odabire novi status zahtjeva. Promjene koje su napravljene spremaju se i evidentiraju u sustavu klikom na gumb "Spremi".
 **Način provjere** | Djelatnik pregledava sve zahtjeve koje je preuzeo i odabire zahtjev kojemu želi promijeniti status. zahtjev kojem je promijenio status se ažurira te prilikom ponovnog otvaranja zahtjeva prikazan je novi status koji je prethodno odabran. Korisnik koji je kreirao zahtjev na listi svojih zahtjeva također vidi ažuriran status na zahtjevu.
-**Prioritet [1-5]** | 3
+**Prioritet [1-5]** | 4
 **Izvor**
 
 Skica promjena statusa zahtjeva:
@@ -187,7 +187,7 @@ Identifikator|FZ-10
 **Zahtjev** | Sustav će omogućiti pisanje komentara na zahtjev djelatniku koji je zahtjev preuzeo
 **Obrazloženje** | Djelatnik na preuzetim zahtjevima može pisati komentar kao davanje povratne informacije korisniku koji je kreirao zahtjev. Komentar je opcionalan i djelatnik CIP-a ne mora pisati nikakve komentare na zahtjeve. U polju preuzetih zahtjeva djelatnik s liste zahtjeva odabire zahtjev. Klikom na gumb "Detalji" otvara se prozor s detaljima zahtjeva u kojemu djelatnik može izmjenjivati detalje zahtjeva. U polje za komentar biti će prikazan komentar korisnika ukoliko je već bio dodijeljen. Ako djelatnik nije upisivao komentar na odabrani zahtjev, polje komentara biti će prazno. Djelatnik će moći izmjenjivati i upisivati komentar na zahtjev unosom teksta u polje komentara. Klikom na gumb "Spremi" sve primjene napravljene na zahtjevu se spremanu i evidentiraju u sustavu. Korisnik koji je zahtjev napravio moći će čitati komentar djelatnika.
 **Način provjere** | Prilikom izmjene ili dodavanja komentara na zahtjev, djelatnik ponovnim odabirom zahtjeva vidi napisan komentar. Korisnik koji je kreirao zahtjev, na zahtjevu vidi dodani komentar od djelatnika CIP-a. 
-**Prioritet [1-5]** | 5
+**Prioritet [1-5]** | 3
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
 Skica upisa komentara na zahtjev:
@@ -219,3 +219,47 @@ Skica statistike zahtjeva:
 ![Skica statistike zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/djelatnici_statistika.png)
 
 ### 3.1 Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera biti će realizirani zahtjevi koji ne spadaju u domenu statistike i izvještaja sustava. To uključuje:
+ - **FZ-1** - Sustav će omogućiti pristup samo autentificiranim korisnicima
+ - **FZ-2** - Sustav će omogućiti kreiranje zahtjeva samo onim korisnicima koji pripadaju osoblju fakulteta
+ - **FZ-3** - Sustav će omogućiti kreiranje zahtjeva uz uvjet da je ispunjen opis zahtjeva
+ - **FZ-4** - Sustav će omogućiti pregledavanje vlastitih zahtjeva ukoliko ih korisnik posjeduje
+ - **FZ-5** - Sustav će omogućiti pregledavanje novih zahtjeva djelatnicima CIP-a
+ - **FZ-6** - Sustav će omogućiti preuzimanje zahtjeva samo djelatnicima CIP-a
+ - **FZ-7** - Sustav će omogućiti pregledavanje preuzetih zahtjeva djelatnika CIP-a ukoliko ih ima
+ - **FZ-8** - Sustav će omogućiti dodjeljivanje prioriteta zahtjeva djelatniku koji je zahtjev preuzeo
+ - **FZ-9** - Sustav će omogućiti promjenu statusa zahtjeva onom djelatniku koji je zahtjev preuzeo
+ - **FZ-10** - Sustav će omogućiti pisanje komentara na zahtjev djelatniku koji je zahtjev preuzeo
+
+U narednim verzijama planirana je realizacija ostalih zahtjeva:
+ - **FZ-11** - Sustav će omogućiti pregledavanje i izradu izvještaja sustava djelatnicima CIP-a
+ - **FZ-12** - Sustav će omogućiti prikaz statističkih podataka o zahtjevima djelatnicima CIP-a
+
+## 4. Nefunkcionalni zahtjevi
+### 4.1 Izgled softvera
+**NFZ-1** - Sustav če interakciju s korisnikom provoditi preko grafičkog sučelja
+
+**NFZ-2** - Sustav će pratiti formalan stil grafičkog sučelja.
+
+### 4.2 Upotrebljivost softvera
+**NFZ-3** - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom unosa opisa zahtjeva od strane osoblja fakulteta.
+
+**NFZ-4** - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira stanja zahtjeva te statusa zahtjeva od strane djelatnika CIP-a.
+
+### 4.3 Performanse softvera
+**NFZ-5** - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
+
+**NFZ-6** - Sustav će osigurati mogućnost simultanog korištenja minimalno 2 korisnika.
+
+### 4.4 Izvođenje softvera i okruženje
+**NFZ-7** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+
+### 4.5 Sigurnost i privatnost
+**NFZ-8** - Sustav će samo osoblju fakulteta i djelatnicima CIP-a omogućiti pristup
+
+**NFZ-9** - Sustav će upotrebljavati podatke o osoblju fakulteta i djelatnika CIP-a u skladu sa odredbama GDPR-a.
+
+### 4.6 Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+## 5. Skice zaslona
