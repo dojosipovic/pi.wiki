@@ -105,6 +105,10 @@ Identifikator|FZ-3
 **Prioritet [1-5]** | 5
 **Izvor** | Autor projekta
 
+Skica zaslona kreiranja zahtjeva:
+
+![Kreiranje zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/korisnik_novizahtjev.png)
+
 Identifikator|FZ-4
 :--------    |:--------
 **Zahtjev** | Sustav će omogućiti pregledavanje vlastitih zahtjeva ukoliko ih korisnik posjeduje
