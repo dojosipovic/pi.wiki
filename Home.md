@@ -117,9 +117,9 @@ Identifikator|FZ-4
 **Prioritet [1-5]** | 1
 **Izvor** | Nastavnici na kolegiju Programsko inženjerstvo
 
-Skica zaslona korisnikovih zahtjeva:
+Skica zaslona detalja zahtjeva osoblja fakulteta:
 
-![Skica zaslona korisnikovih zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/korisnik.png)
+![Skica zaslona detalja zahtjeva osoblja fakulteta](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/korisnik_zahtjev_detalj.png)
 
 ### Djelatnici CIP-a
 Identifikator|FZ-5
