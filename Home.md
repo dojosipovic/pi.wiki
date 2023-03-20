@@ -287,4 +287,14 @@ Interaktivni prototip za grupu *djelatnici* (djelatnici CIP-a) dostupan je na li
 ![Novi zahtjev](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_korisnik_novizahtjev.jpg)
 ### 5.5 Skica zaslona detalja zahtjeva *korisnika*
 ![Detalji korisnik](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_korisnik_detalji.jpg)
-### 5.2 Skica zaslona djelatnika CIP-a
+### 5.6 Skica zaslona djelatnika CIP-a
+![Zaslon djelatnika](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik.jpg)
+### 5.7 Skica zaslona detalja novog zahtjeva
+![Detalji novog zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik_nepreuzeti.jpg)
+### 5.8 Skica zaslona detalja preuzetog zahtjeva
+![Detalji preuzetog zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik_preuzeti.jpg)
+### 5.9 Skica zaslona statističkih podataka
+![Skica statističkih podataka](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik_statistika.jpg)
+### 5.10 Skice zaslona izvještaja
+![Izvještaj 1](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik_izvjestaj1.jpg)
+![Izvještaj 2](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_djelatnik_izvjestaj2.jpg)
