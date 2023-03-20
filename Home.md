@@ -42,6 +42,7 @@ Help Desk služi za evidenciju zahtjeva te njihovo praćenje i dokumentiranje u 
  - *Help Desk* - naziv softverskog rješenja
  - *korisnici* - grupa korisnika u koju spada osoblje fakulteta
  - *djelatnici* - grupa korisnika u koju spadaju djelatnici CIP-a
+ - *zahtjevi* - zahtjevi *korisnika* (engl. *tickets*) koje osoblje fakulteta kreira u sustavu
 ### 1.4. Reference
 1. "830-1998 - IEEE Recommended Practice for Software Requirements Specifications" IEEE, 1998. \[Online\]. Available: https://ieeexplore.ieee.org/document/720574
 2. Dokument opisa problemske domene
