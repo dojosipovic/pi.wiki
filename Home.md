@@ -1,4 +1,4 @@
-# Analiza i specifikacija zahtjeva za Help Desk
+# Softver Help Desk za Centar za informatičku podršku (CIP)
 
 ## 1. Uvod
 ### 1.1. Svrha
