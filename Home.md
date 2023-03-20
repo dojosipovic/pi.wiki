@@ -237,7 +237,7 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1 Izgled softvera
-**NFZ-1** - Sustav če interakciju s korisnikom provoditi preko grafičkog sučelja
+**NFZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
 
 **NFZ-2** - Sustav će pratiti formalan stil grafičkog sučelja.
 
