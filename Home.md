@@ -273,9 +273,9 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ## 5. Skice zaslona
 ### 5.1 Interaktivni prototip
-Interaktivni prototip za grupu *korisnici* (osoblje fakulteta) dostupan je na linku:
+Interaktivni prototip za grupu *korisnici* (osoblje fakulteta) dostupan je na [linku](https://www.figma.com/proto/6to1eYSfMbkIKB7twHGajn/Untitled?node-id=1-4&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A4).
 
-Interaktivni prototip za grupu *djelatnici* (djelatnici CIP-a) dostupan je na linku:
+Interaktivni prototip za grupu *djelatnici* (djelatnici CIP-a) dostupan je na [linku](https://www.figma.com/proto/6to1eYSfMbkIKB7twHGajn/Untitled?node-id=31-81&scaling=min-zoom&page-id=3%3A15&starting-point-node-id=31%3A81)
 
 ### 5.2 Skica zaslona prijave u sustav
 ![Prijava](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_prijava.jpg)
