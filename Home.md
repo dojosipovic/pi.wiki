@@ -248,27 +248,25 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1 Izgled softvera
-**NFZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja
+**NFZ-1** - Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja (Metrika: pokretanje i korištenje aplikacije)
 
-**NFZ-2** - Sustav će pratiti formalan stil grafičkog sučelja.
+**NFZ-2** - Sustav će pratiti formalan stil grafičkog sučelja. (Metrika: analiza grafičkog sučelja aplikacije)
 
 ### 4.2 Upotrebljivost softvera
-**NFZ-3** - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom unosa opisa zahtjeva od strane osoblja fakulteta.
-
-**NFZ-4** - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira stanja zahtjeva te statusa zahtjeva od strane djelatnika CIP-a.
+**NFZ-3** - Sustav će ponuditi mehanizme koji će smanjiti mogućnost grešaka prilikom odabira stanja zahtjeva te statusa zahtjeva od strane djelatnika CIP-a. (Metrika: korištenje padajućih izbornika za definiranje stanja i statusa)
 
 ### 4.3 Performanse softvera
-**NFZ-5** - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
+**NFZ-4** - Sustav će biti dostupan 24 sata na dan 365 dana u godini. (Metrika: provjeriti dostupnost sustava u nasumično odabranim vremenima te pregledavanje zapisnika poslužitelja)
 
-**NFZ-6** - Sustav će osigurati mogućnost simultanog korištenja minimalno 2 korisnika.
+**NFZ-5** - Sustav će osigurati mogućnost simultanog korištenja minimalno 2 korisnika. (Metrika: Praćenje rada sustava kada ga koriste dva ili više korisnika istovremeno)
 
 ### 4.4 Izvođenje softvera i okruženje
-**NFZ-7** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+**NFZ-6** - Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom. (Metrika: prikupiti podatke o ispravnom radu aplikacije od korisnika putem ankete)
 
 ### 4.5 Sigurnost i privatnost
-**NFZ-8** - Sustav će samo osoblju fakulteta i djelatnicima CIP-a omogućiti pristup
+**NFZ-7** - Sustav će samo osoblju fakulteta i djelatnicima CIP-a omogućiti pristup (Metrika: Provjera dodanih korisnika aplikacije u bazi podataka)
 
-**NFZ-9** - Sustav će upotrebljavati podatke o osoblju fakulteta i djelatnika CIP-a u skladu sa odredbama GDPR-a.
+**NFZ-8** - Sustav će upotrebljavati podatke o osoblju fakulteta i djelatnika CIP-a u skladu sa odredbama GDPR-a. (Metrika: Provesti anketu korisnicima jesu li mogli doprijeti do privatnih podataka ostalih korisnika)
 
 ### 4.6 Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
