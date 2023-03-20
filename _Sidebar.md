@@ -1,5 +1,5 @@
 # Sadržaj
-## [Softver Help Desk za Centar za informatičku podršku (CIP)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#analiza-i-specifikacija-zahtjeva-za-help-desk)
+## [Softver Help Desk za Centar za informatičku podršku (CIP)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#softver-help-desk-za-centar-za-informati%C4%8Dku-podr%C5%A1ku-cip)
 1. [Uvod](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#1-uvod)
    - [Svrha](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#11-svrha)
    - [Opseg](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#12-opseg)
