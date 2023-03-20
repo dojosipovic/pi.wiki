@@ -274,3 +274,17 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ## 5. Skice zaslona
+### 5.1 Interaktivni prototip
+Interaktivni prototip za grupu *korisnici* (osoblje fakulteta) dostupan je na linku:
+
+Interaktivni prototip za grupu *djelatnici* (djelatnici CIP-a) dostupan je na linku:
+
+### 5.2 Skica zaslona prijave u sustav
+![Prijava](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_prijava.jpg)
+### 5.3 Skica zaslona osoblja fakulteta
+![Zaslon osoblja](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_korisnik.jpg)
+### 5.4 Skica zaslona kreiranja zahtjeva
+![Novi zahtjev](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_korisnik_novizahtjev.jpg)
+### 5.5 Skica zaslona detalja zahtjeva *korisnika*
+![Detalji korisnik](https://github.com/foivz/pi2023-zadace-djosipovi21/blob/master/Documentation/prototip_korisnik_detalji.jpg)
+### 5.2 Skica zaslona djelatnika CIP-a
