@@ -36,3 +36,23 @@
    - [Skica zaslona detalja preuzetog zahtjeva](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#58-skica-zaslona-detalja-preuzetog-zahtjeva)
    - [Skica zaslona statističkih podataka](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#59-skica-zaslona-statisti%C4%8Dkih-podataka)
    - [Skice zaslona izvještaja](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki#510-skice-zaslona-izvje%C5%A1taja)
+
+## 2. [Specifikacija dizajna programskog proizvoda Help Desk](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk)
+
+1. [Opis slučajeva korištenja](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#21-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+2. [Specifikacija slučaja korištenja Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-promjena-statusa-zahtjeva-fz-9)
+   - [Detaljna specifikacija Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#221-detaljna-specifikacija-promjena-statusa-zahtjeva-fz-9)
+   - [Skice ekrana uključenih u Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#222-skice-ekrana-uklju%C4%8Denih-u-promjena-statusa-zahtjeva-fz-9)
+   - [Dijagram slijeda Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#223-dijagram-slijeda-promjena-statusa-zahtjeva-fz-9)
+   - [Dijagram aktivnosti Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#224-dijagram-aktivnosti-promjena-statusa-zahtjeva-fz-9)
+   - [Dijagram klasa Promjena statusa zahtjeva (FZ-9)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#225-dijagram-klasa-promjena-statusa-zahtjeva-fz-9)
+3. [Specifikacija slučaja korištenja Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#23-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+   - [Detaljna specifikacija Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#231-detaljna-specifikacija-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+   - [Skice ekrana uključenih u Detaljna specifikacija Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#232-skice-ekrana-uklju%C4%8Denih-u-detaljna-specifikacija-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+   - [Dijagram slijeda Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#233-dijagram-slijeda-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+   - [Dijagram aktivnosti Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#234-dijagram-aktivnosti-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+   - [Dijagram klasa Prikazivanje statističkih podataka (FZ-12)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#235-dijagram-klasa-prikazivanje-statisti%C4%8Dkih-podataka-fz-12)
+
+4. [Kompletan dijagram klasa](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#24-kompletan-dijagram-klasa)
+
+5. [Kompletan model podataka (ERA dijagram)](https://github.com/foivz/pi2023-zadace-djosipovi21/wiki/2.-Specifikacija-dizajna-programskog-proizvoda-Help-Desk#25-kompletan-model-podataka-era-dijagram)
