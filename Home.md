@@ -1,3 +1,6 @@
+## Podaci za prijavu
+ - `mmarkic`:`mmarkic` (Marko Markic) - Korisnik (dodavanje podataka u bazu, čitanje podataka iz baze), ostali korisnici: `llukic`:`llukic` (Luka lukic)
+ - `iivic`:`iivic` (Ivo Ivic) - Djelatnik CIP-a (ažuriranje, pretraživanje, čitanje, brisanje), ostali djelatnici: `lleic`:`lleic` (Leo Leic)
 # Softver Help Desk za Centar za informatičku podršku (CIP)
 
 ## 1. Uvod
